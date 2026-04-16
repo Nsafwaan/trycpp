@@ -14,7 +14,7 @@ void pira(){
 }
 int main() {
 
-    cout<<"git and github"<<"\n";
+    cout<<"hello Github!"<<"\n";
     pira();
     return 0;
 }
